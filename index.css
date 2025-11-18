@@ -8,13 +8,14 @@ body {
     align-items: center;
     justify-content: center;
     padding: 40px 20px;
+    height: 100vh;
+    margin: 20px 0;
 }
 .container {
     background-color: white;
     border: 1px solid rgb(22, 21, 21);
     border-radius: 8px;
     padding: 35px 35px;
-    width: 60%;
     max-width: 540px;
     height: 100vh;
     box-shadow: 0 5px 15px black;
@@ -28,8 +29,54 @@ body {
 }
 .card p {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 12px;
+    font-size: medium;
     color: rgb(99, 93, 93);
-    margin-bottom: 10px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.label {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-size: larger;
+    margin-bottom: 8px 0 5px 0;
 }
 
+.si {
+    width: 100%;
+    padding: 12px 10px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+input[type="email"],
+input[type="text"]{
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    
+}
+.tai {
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid gray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.btn {
+    width: 95%;
+    margin-top: 20px;
+    padding: 14px 18px;
+    color: white;
+    background-color: rgb(68, 68, 146);
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: rgb(96, 158, 96);
+    cursor: pointer;
+}
